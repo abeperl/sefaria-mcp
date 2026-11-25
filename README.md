@@ -95,5 +95,7 @@ This repo uses semantic commits with the `fix`, `feat`, and `chore` keywords.
 
 Special thanks to [@Sivan22](https://github.com/Sivan22) for pioneering the first Sefaria MCP server ([mcp-sefaria-server](https://github.com/Sivan22/mcp-sefaria-server)), which inspired this project and the broader effort to make Jewish texts accessible to LLMs and modern AI tools.
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/abeperl-awesome-stars-1gh2tc?v=70b975b03154613558651644d8cfaec6)](https://m8ven.ai/mcp/abeperl-awesome-stars-1gh2tc?s=readme)
+
 ## License
 MIT
